@@ -1,0 +1,13 @@
+{
+  "name": "stranger_things",
+  "build": {
+    "libArchive": false,
+    "includeDir": "../../wled00",
+    "libLDFMode": "chain+"
+  },
+  "dependencies": {
+    "sinricpro/SinricPro": "3.5.2",
+    "links2004/WebSockets": "^2.4.0",
+    "bblanchon/ArduinoJson": "^7.0.3"
+  }
+}
